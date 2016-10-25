@@ -13,3 +13,9 @@ The project contains several interdependent modules
   * _kmer coutning_
   * _Smith Waterman_ dynamic programmin
   * _Hamming distance_ calculation
+
+The **lib-bio** package also contains two applications
+* **bio-tk** is a toolkit that implements some task
+* **simulator** is a stand-alone project (_i.e._, not dependent from any other part of lib-bio) that contains code to perform simulation on synthetic data
+
+Keep in mind the lib-bio has been developed to fulfill specific research purposes and therefore may not contain the algorithm(s) and/or data structure you need. Feel free to fork this project and develop it to best suit your needs.
